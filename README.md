@@ -2,9 +2,9 @@ GroundStudio Flash 64 module
 ====================================
 ![SPI Flash module REV0 1](https://github.com/GroundStudio/GroundStudio_8MB_SPI_Flash_module/assets/77836107/00ba62b7-7a47-4130-bf37-534c8a7b0bd7)
 
-Get it from [ardushop.ro](https://ardushop.ro/ro/home/1848-modul-memorie-flash-64bit-8mbyte.html)
+Get it from [ardushop.ro](https://ardushop.ro/en/groundstudio/1306-modul-memorie-flash-64bit-8mbyte-6427854000095.html)
 
-Explore all the GroundStudio products at [GroundStudio.ro](https://groundstudio.ro/)
+Explore all the GroundStudio products at [ardushop.ro](https://ardushop.ro/en/37-groundstudio)
 
 Description
 -------------------
